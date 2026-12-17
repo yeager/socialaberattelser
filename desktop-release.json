@@ -1,0 +1,12 @@
+{
+  "name": "socialaberattelser",
+  "version": "0.1.8",
+  "module": "socialaberattelser",
+  "python_path": ".",
+  "entry": "socialaberattelser.main:main",
+  "icon": "socialaberattelser",
+  "description": "Create and view social stories with images for autism",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
